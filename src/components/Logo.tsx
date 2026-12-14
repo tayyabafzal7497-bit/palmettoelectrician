@@ -1,5 +1,5 @@
 /**
- * Palmetto Electrician wordmark — SVG text logo with a lightning-bolt mark.
+ * Palmetto Electrician wordmark — custom badge image mark + wordmark.
  * Light variant for dark backgrounds via `light` prop.
  */
 export function Logo({
@@ -9,37 +9,36 @@ export function Logo({
   light?: boolean;
   className?: string;
 }) {
-  const word = light ? "#ffffff" : "#2b1226";
-  const sub = light ? "#f5c518" : "#8e2434";
   return (
-    <svg
-      viewBox="0 0 240 56"
-      className={className}
+    <span
+      className={`inline-flex items-center gap-2.5 select-none ${className}`}
       role="img"
       aria-label="Palmetto Electrician"
     >
-      <path d="M14 2 L6 30 H13 L10 54 L24 22 H16 Z" fill="#f5c518" />
-      <text
-        x="30"
-        y="30"
-        fontFamily="'Source Serif 4', Georgia, serif"
-        fontWeight="700"
-        fontSize="26"
-        fill={word}
-      >
-        Palmetto
-      </text>
-      <text
-        x="32"
-        y="52"
-        fontFamily="'Inter Tight', sans-serif"
-        fontWeight="600"
-        fontSize="11"
-        letterSpacing="6"
-        fill={sub}
-      >
-        ELECTRICIAN
-      </text>
-    </svg>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/brand/logo-mark.png"
+        alt=""
+        width={44}
+        height={44}
+        className="h-full w-auto shrink-0"
+      />
+      <span className="flex flex-col leading-none">
+        <span
+          className={`font-serif text-[22px] font-bold tracking-tight ${
+            light ? "text-white" : "text-[#2b1226]"
+          }`}
+        >
+          Palmetto
+        </span>
+        <span
+          className={`mt-1 font-sans text-[10px] font-semibold uppercase tracking-[0.38em] ${
+            light ? "text-[#f5c518]" : "text-[#8e2434]"
+          }`}
+        >
+          ELECTRICIAN
+        </span>
+      </span>
+    </span>
   );
 }
