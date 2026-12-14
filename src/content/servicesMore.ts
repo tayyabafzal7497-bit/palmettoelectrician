@@ -24,7 +24,7 @@ export const moreServices: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/ev-charger.webp",
     seoTitle: "EV Charger Installation in Palmetto, FL",
     metaDescription:
       "EV charger installation in Palmetto, FL. A dedicated circuit sized for your charger and your panel, installed by a local electrician.",
@@ -99,7 +99,7 @@ export const moreServices: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/surge-protection.webp",
     seoTitle: "Whole-Home Surge Protection in Palmetto, FL",
     metaDescription:
       "Whole-home surge protection in Palmetto, FL. A panel-mounted device that guards appliances and electronics from surges, installed by a local electrician.",
@@ -174,7 +174,7 @@ export const moreServices: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/detectors.webp",
     seoTitle: "Smoke & Carbon Monoxide Detector Installation in Palmetto, FL",
     metaDescription:
       "Smoke and carbon monoxide detector installation in Palmetto, FL. Hardwired, interconnected detectors placed where code requires them.",
@@ -333,7 +333,7 @@ export const moreServices: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/outdoor-lighting.webp",
     seoTitle: "Outdoor Lighting in Palmetto, FL",
     metaDescription:
       "Outdoor lighting in Palmetto, FL. Landscape, security, and patio lighting wired for Gulf Coast weather by a local electrician.",
@@ -412,7 +412,7 @@ export const moreServices: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/generator.webp",
     seoTitle: "Generator Transfer Switch Installation in Palmetto, FL",
     metaDescription:
       "Generator transfer switch installation in Palmetto, FL. Safe, code-compliant generator hookups for storm season, by a local electrician.",

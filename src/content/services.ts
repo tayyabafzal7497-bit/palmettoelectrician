@@ -58,7 +58,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/panel-upgrade.webp",
     seoTitle: "Electrical Panel Upgrades in Palmetto, FL",
     metaDescription:
       "Electrical panel upgrades in Palmetto, FL. Replace an aging, full, or unsafe panel with capacity for today's loads. Get a written quote.",
@@ -147,7 +147,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/breaker-repair.webp",
     seoTitle: "Circuit Breaker Repair in Palmetto, FL",
     metaDescription:
       "Circuit breaker repair in Palmetto, FL. Breakers that trip, buzz, or won't reset — diagnosed by a local electrician, fixed with the right breaker type.",
@@ -226,7 +226,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/outlet-repair.webp",
     seoTitle: "Outlet & Switch Repair in Palmetto, FL",
     metaDescription:
       "Outlet and switch repair in Palmetto, FL. Dead outlets, loose plugs, flickering switches, and GFCI problems fixed by a local electrician.",
@@ -309,7 +309,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/troubleshooting.webp",
     seoTitle: "Troubleshooting & Power Loss in Palmetto, FL",
     metaDescription:
       "Power loss troubleshooting in Palmetto, FL. Partial outages, flickering lights, and dead circuits traced to the cause by a local electrician.",
@@ -389,7 +389,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/ceiling-fan.webp",
     seoTitle: "Ceiling Fan Installation in Palmetto, FL",
     metaDescription:
       "Ceiling fan installation in Palmetto, FL. Fans hung on fan-rated boxes, wired for separate light and fan control, by a local electrician.",
@@ -468,7 +468,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/.webp",
+    photo: "/photos/lighting.webp",
     seoTitle: "Lighting Installation in Palmetto, FL",
     metaDescription:
       "Lighting installation in Palmetto, FL. Recessed lights, chandeliers, under-cabinet lighting, and dimmers installed by a local electrician.",
