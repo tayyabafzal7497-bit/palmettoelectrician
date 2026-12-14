@@ -18,6 +18,8 @@ import { CtaBand } from "@/components/CtaBand";
 import { ProblemFinder } from "@/components/ProblemFinder";
 import { WorkGallery } from "@/components/WorkGallery";
 import { galleryPhotos } from "@/content/gallery";
+import { BeforeAfterSection } from "@/components/BeforeAfterSection";
+import { beforeAfters } from "@/content/beforeAfter";
 import { Reviews } from "@/components/Reviews";
 import { JsonLd } from "@/components/JsonLd";
 import { pageGraph } from "@/lib/schema";
@@ -286,6 +288,8 @@ export default function HomePage() {
       <Reviews />
 
       <WorkGallery photos={galleryPhotos} />
+
+      <BeforeAfterSection items={beforeAfters} />
 
 
       {/* FAQ */}
