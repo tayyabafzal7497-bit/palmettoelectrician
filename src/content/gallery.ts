@@ -8,37 +8,37 @@ import type { GalleryPhoto } from "@/components/WorkGallery";
  */
 export const galleryPhotos: GalleryPhoto[] = [
   {
-    src: "/photos/panel-upgrade.svg",
+    src: "/photos/.webp",
     alt: "Illustration of an electrical panel with breakers",
     caption: "Panels: capacity, labeling, and safe breaker types",
     category: "Panels",
   },
   {
-    src: "/photos/ev-charger.svg",
+    src: "/photos/.webp",
     alt: "Illustration of a home EV charger on a wall",
     caption: "EV charging: dedicated circuits sized to the home",
     category: "Installation",
   },
   {
-    src: "/photos/lighting.svg",
+    src: "/photos/.webp",
     alt: "Illustration of ceiling lights",
     caption: "Lighting: layout, dimming, and LED compatibility",
     category: "Lighting",
   },
   {
-    src: "/photos/outdoor-lighting.svg",
+    src: "/photos/.webp",
     alt: "Illustration of outdoor landscape lighting",
     caption: "Outdoor: wet-location wiring and GFCI protection",
     category: "Outdoor",
   },
   {
-    src: "/photos/generator.svg",
+    src: "/photos/.webp",
     alt: "Illustration of a generator with a transfer switch",
     caption: "Storm readiness: transfer switches and surge protection",
     category: "Storm readiness",
   },
   {
-    src: "/photos/wiring.svg",
+    src: "/photos/breaker-repair.webp",
     alt: "Illustration of electrical wiring and circuits",
     caption: "Wiring: grounded circuits and safe connections",
     category: "Systems",

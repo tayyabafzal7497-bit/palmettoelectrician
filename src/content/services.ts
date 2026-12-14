@@ -15,28 +15,28 @@ export const serviceCategories: ServiceCategory[] = [
     name: "Safety & Repair",
     blurb:
       "Panels, breakers, outlets and faults — the work that keeps a home safe when power misbehaves.",
-    photo: "/photos/cat-safety.svg",
+    photo: "/photos/breaker-repair.webp",
   },
   {
     slug: "installation",
     name: "Installation",
     blurb:
       "Fans, lighting, EV chargers and generators installed to code, with the circuit capacity checked first.",
-    photo: "/photos/cat-installation.svg",
+    photo: "/photos/lighting.webp",
   },
   {
     slug: "home-systems",
     name: "Home Systems",
     blurb:
       "Wiring, surge protection and detectors — the systems behind the walls that protect the whole house.",
-    photo: "/photos/cat-systems.svg",
+    photo: "/photos/ev-charger.webp",
   },
   {
     slug: "outdoor",
     name: "Outdoor & Specialty",
     blurb:
       "Outdoor lighting, pool equipment circuits and transfer switches built for Gulf Coast weather.",
-    photo: "/photos/cat-outdoor.svg",
+    photo: "/photos/outdoor-lighting.webp",
   },
 ];
 
@@ -58,7 +58,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/panel-upgrade.svg",
+    photo: "/photos/.webp",
     seoTitle: "Electrical Panel Upgrades in Palmetto, FL",
     metaDescription:
       "Electrical panel upgrades in Palmetto, FL. Replace an aging, full, or unsafe panel with capacity for today's loads. Get a written quote.",
@@ -147,7 +147,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/breaker-repair.svg",
+    photo: "/photos/.webp",
     seoTitle: "Circuit Breaker Repair in Palmetto, FL",
     metaDescription:
       "Circuit breaker repair in Palmetto, FL. Breakers that trip, buzz, or won't reset — diagnosed by a local electrician, fixed with the right breaker type.",
@@ -226,7 +226,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/outlet-repair.svg",
+    photo: "/photos/.webp",
     seoTitle: "Outlet & Switch Repair in Palmetto, FL",
     metaDescription:
       "Outlet and switch repair in Palmetto, FL. Dead outlets, loose plugs, flickering switches, and GFCI problems fixed by a local electrician.",
@@ -309,7 +309,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/troubleshooting.svg",
+    photo: "/photos/.webp",
     seoTitle: "Troubleshooting & Power Loss in Palmetto, FL",
     metaDescription:
       "Power loss troubleshooting in Palmetto, FL. Partial outages, flickering lights, and dead circuits traced to the cause by a local electrician.",
@@ -389,7 +389,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/ceiling-fan.svg",
+    photo: "/photos/.webp",
     seoTitle: "Ceiling Fan Installation in Palmetto, FL",
     metaDescription:
       "Ceiling fan installation in Palmetto, FL. Fans hung on fan-rated boxes, wired for separate light and fan control, by a local electrician.",
@@ -468,7 +468,7 @@ export const services: Service[] = [
     status: "PUBLISHED",
     updated: UPDATED,
     timelineOptions: TIMELINE,
-    photo: "/photos/lighting.svg",
+    photo: "/photos/.webp",
     seoTitle: "Lighting Installation in Palmetto, FL",
     metaDescription:
       "Lighting installation in Palmetto, FL. Recessed lights, chandeliers, under-cabinet lighting, and dimmers installed by a local electrician.",

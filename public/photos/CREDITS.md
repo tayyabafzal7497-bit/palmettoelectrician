@@ -1,9 +1,6 @@
 # Photos and illustrations — Palmetto Electrician
 
-No worker or job photographs are used on this site.
+The `/photos/*.webp` files in this directory are AI-generated editorial illustrations created specifically for this site.
 
-- All `/photos/*.svg` files are decorative illustrations created for this site
-  (geometric patterns in the site palette with a lightning-bolt mark).
-  They are NOT photographs of real jobs, workers, or customers' homes.
-- No stock photography is currently used. If real licensed photography is
-  added later, its source and license will be recorded here.
+- They are NOT photographs of real customer homes or specific past jobs.
+- Generated and converted to 1200x750 WebP (`public/photos/*.webp`).
