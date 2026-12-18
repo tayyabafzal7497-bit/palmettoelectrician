@@ -484,4 +484,87 @@ export const moreServices: Service[] = [
       "whole-home-surge-protection",
     ],
   },
+  {
+    slug: "christmas-lighting-installation",
+    name: "Christmas Lighting Services",
+    category: "outdoor",
+    status: "PUBLISHED",
+    updated: UPDATED,
+    timelineOptions: TIMELINE,
+    photo: "/photos/outdoor-lighting.webp",
+    seoTitle: "Christmas & Holiday Lighting Services in Palmetto, FL",
+    metaDescription:
+      "Christmas and holiday lighting electrical services in Palmetto, FL. Dedicated outdoor GFCI outlets, soffit receptacles, timers, and safe exterior circuits.",
+    h1: "Christmas & Holiday Lighting Services in Palmetto, FL",
+    answer:
+      "Safe Christmas and holiday lighting starts with the power behind the display: dedicated exterior GFCI circuits, soffit or eaves outlets with weatherproof in-use covers, and properly rated timers or smart switches. An electrician installs the outdoor receptacles, checks total lighting load so breakers do not trip, and eliminates long, exposed extension cords across driveways and damp Florida lawns.",
+    intro: [
+      "Holiday lighting in Palmetto and along the Manatee River puts outdoor outlets and extension cords through heavy coastal humidity, evening dew, and afternoon rain. Most tripped breakers and dark displays happen because homeowners have to daisy-chain cords from a single garage or patio outlet that is already shared with other loads.",
+      "Whether you are planning roofline C9 LEDs, palm tree wraps, yard displays, or permanent architectural trim lighting, an electrician can add dedicated GFCI-protected soffit outlets, weatherproof in-use covers, and astronomical timers so your display turns on and off automatically without overloaded cords.",
+    ],
+    signs: [
+      {
+        title: "Extension cords running through windows, doors, or across walkways",
+        body: "Pinched cords and exposed plugs in damp grass are a shock and trip hazard. Dedicated soffit and yard outlets power displays right where they mount.",
+      },
+      {
+        title: "Breakers or GFCI outlets tripping when holiday lights turn on",
+        body: "Older exterior circuits often share power with garage or bathroom outlets. A dedicated lighting circuit keeps the display steady without tripping.",
+      },
+      {
+        title: "No outlets near the roofline, eaves, or front palms",
+        body: "Adding weatherproof soffit receptacles or pedestal outlets near trees and rooflines eliminates messy drop cords and makes decorating faster every year.",
+      },
+    ],
+    process: [
+      {
+        title: "Plan outlet locations and total lighting load",
+        body: "Your electrician maps out roofline, soffit, and landscape zones and calculates amperage so circuits are sized with comfortable headroom.",
+      },
+      {
+        title: "Install GFCI-protected exterior & soffit outlets",
+        body: "Weather-resistant receptacles with in-use bubble covers and corrosion-resistant hardware are wired for Florida's humid coastal air.",
+      },
+      {
+        title: "Add timers, smart control, and test under load",
+        body: "Programmable or dusk-to-dawn timers are set up and every GFCI circuit is tested under full display load before you hang a single strand.",
+      },
+    ],
+    costFactors: [
+      "Number of soffit, eaves, or yard outlets needed",
+      "Whether a dedicated circuit from the panel is required",
+      "Distance and routing through attic, soffits, or underground conduit",
+      "Dusk-to-dawn timers, smart switches, or permanent track lighting power",
+    ],
+    diy: {
+      safe: [
+        "Using UL-listed outdoor LED strands rated for wet locations",
+        "Plugging displays into existing GFCI-protected outlets with in-use covers",
+      ],
+      stop: [
+        "Daisy-chaining multiple power strips or indoor extension cords outdoors",
+        "Running cords through closed garage doors or windows that pinch insulation",
+        "Adding soffit outlets or tapping into attic junction boxes without proper wiring",
+      ],
+    },
+    faqs: [
+      {
+        q: "Can you install outlets in the soffit or eaves for Christmas lights?",
+        a: "Yes. Soffit outlets are one of the cleanest upgrades for holiday lighting. They are GFCI-protected, tucked neatly under the eaves, and can be wired to an interior switch or timer so you never have to climb a ladder just to unplug lights.",
+      },
+      {
+        q: "Do outdoor holiday lighting circuits require GFCI protection?",
+        a: "Yes. Code requires GFCI protection and weather-resistant receptacles with weatherproof in-use covers for exterior outlets, which is especially important in Florida's damp, humid winters.",
+      },
+      {
+        q: "Are LED Christmas lights less likely to trip my breaker?",
+        a: "Yes. LED strands draw a fraction of the power of older incandescent bulbs, reducing circuit load and heat. However, water intrusion at cord connections can still trip a GFCI, which is why weatherproof connections and dedicated outlets matter.",
+      },
+    ],
+    related: [
+      "outdoor-lighting",
+      "outlet-switch-repair",
+      "lighting-installation",
+    ],
+  },
 ];

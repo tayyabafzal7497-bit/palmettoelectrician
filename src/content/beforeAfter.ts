@@ -41,7 +41,7 @@ export const beforeAfters: BeforeAfter[] = [
   {
     slug: "outdoor-lighting-before-after",
     title: "Exterior Utility Setup to Architectural Lighting",
-    serviceSlug: "outdoor-landscape-lighting",
+    serviceSlug: "outdoor-lighting",
     beforePhoto: "/photos/generator.webp",
     afterPhoto: "/photos/outdoor-lighting.webp",
     caption:
