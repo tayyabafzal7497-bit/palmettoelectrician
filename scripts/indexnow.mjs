@@ -22,7 +22,7 @@ if (!KEY) {
 
 const BASE = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://brushwellpainting.com"
+  "https://palmettoelectricians.vercel.app"
 ).replace(/\/$/, "");
 const HOST = new URL(BASE).host;
 
@@ -33,7 +33,15 @@ async function fetchText(url) {
 }
 
 function extractLocs(xml) {
-  return [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((m) => m[1].trim());
+  return [...xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/g)].map((m) => {
+    const raw = m[1].trim();
+    try {
+      const u = new URL(raw);
+      return `${BASE}${u.pathname}${u.search}`;
+    } catch {
+      return raw;
+    }
+  });
 }
 
 async function collectSitemapUrls() {
