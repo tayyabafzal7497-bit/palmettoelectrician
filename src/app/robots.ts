@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
 
 /**
  * Production: allow everything except API, thank-you and tracking params.
@@ -24,7 +25,7 @@ export default function robots(): MetadataRoute.Robots {
           disallow: ["/api/", "/thank-you/", ...disallowParams.map((p) => `/*?*${p}*`)],
         },
       ],
-      sitemap: "https://palmettoelectrician.com/sitemap.xml",
+      sitemap: `${SITE_URL}/sitemap.xml`,
     };
   }
   return {
