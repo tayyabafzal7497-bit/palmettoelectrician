@@ -22,7 +22,7 @@ if (!KEY) {
 
 const BASE = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://palmettoelectricians.vercel.app"
+  "https://www.palmettoelectrician.com"
 ).replace(/\/$/, "");
 const HOST = new URL(BASE).host;
 

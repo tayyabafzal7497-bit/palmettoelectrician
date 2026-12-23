@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://palmettoelectricians.vercel.app";
+  "https://www.palmettoelectrician.com";
 
 export interface PageMeta {
   title: string;
