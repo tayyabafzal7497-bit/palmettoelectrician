@@ -12,6 +12,12 @@ interface Topic {
 }
 
 const TOPICS: Topic[] = [
+  { match: /\bburning smell\b/i, label: "burning smell from the breaker panel", path: "/resources/burning-smell-from-breaker-panel/" },
+  { match: /\bpanel upgrade cost\b/i, label: "panel upgrade cost factors", path: "/resources/panel-upgrade-cost-factors/" },
+  { match: /\bwhole[- ]house generator\b/i, label: "whole-house generator installation", path: "/electrical-services/whole-house-generator-installation/" },
+  { match: /\bemergency electrician\b/i, label: "emergency electrician", path: "/electrical-services/emergency-electrician/" },
+  { match: /\belectrical inspection\b/i, label: "electrical inspection", path: "/electrical-services/electrical-inspection/" },
+  { match: /\belectrical repair\b/i, label: "electrical repair", path: "/electrical-services/electrical-repair/" },
   { match: /\bbreaker (keeps )?tripping\b/i, label: "breaker keeps tripping", path: "/resources/breaker-keeps-tripping/" },
   { match: /\bGFCI\b/, label: "GFCI outlets", path: "/resources/gfci-outlets-explained/" },
   { match: /\bpanel upgrade\b/i, label: "panel upgrade", path: "/resources/panel-upgrade-signs/" },
