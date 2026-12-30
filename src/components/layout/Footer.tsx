@@ -26,7 +26,7 @@ export function Footer() {
               Call {site.phoneDisplay}
             </a>
             <Link href={routes.requestService()} className="btn-outline-light !min-h-[44px] !text-sm">
-              Get a free quote
+              Get a written quote
             </Link>
           </div>
         </div>

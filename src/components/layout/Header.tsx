@@ -345,7 +345,7 @@ export function Header() {
                   className="btn-primary w-full"
                   onClick={() => setDrawerOpen(false)}
                 >
-                  Get a free quote
+                  Get a written quote
                 </Link>
               </div>
             </aside>
