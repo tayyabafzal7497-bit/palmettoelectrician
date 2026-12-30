@@ -6,8 +6,8 @@ import { site } from "@/content/site";
 import { track } from "@/lib/analytics";
 
 export function CtaBand({
-  title = "Ready for a fresh coat?",
-  lede = "Tell us about the project. An independent local electrician will follow up with a clear written quote.",
+  title = "Need an electrician in Manatee County?",
+  lede = "Tell us about the job. An independent local electrician will follow up — get a written quote first, before any work starts.",
 }: {
   title?: string;
   lede?: string;
@@ -25,7 +25,7 @@ export function CtaBand({
             className="btn-primary"
             onClick={() => track("cta_click", { location: "cta-band" })}
           >
-            Get a free quote
+            Get a written quote
           </Link>
           <a href={`tel:${site.phoneE164}`} className="btn-outline-light">
             Call {site.phoneDisplay}
