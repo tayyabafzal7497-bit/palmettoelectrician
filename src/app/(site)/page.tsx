@@ -102,7 +102,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href={routes.requestService()} className="btn-primary">
-                Get a free quote
+                Get a written quote
               </Link>
               <a href={`tel:${site.phoneE164}`} className="btn-outline-light">
                 Call {site.phoneDisplay}
@@ -115,7 +115,7 @@ export default function HomePage() {
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-white/60">Quote</dt>
-                <dd className="mt-1 font-serif text-xl font-semibold">Free &amp; written</dd>
+                <dd className="mt-1 font-serif text-xl font-semibold">Written first</dd>
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-white/60">Electricians</dt>
