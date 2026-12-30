@@ -73,11 +73,11 @@ export function ServiceTemplate({ service }: { service: Service }) {
                 Call {site.phoneDisplay}
               </a>
               <Link href={routes.requestService({ service: service.slug })} className="btn-outline-light">
-                Get a free quote
+                Get a written quote
               </Link>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-white/80">
-              {["Free written quotes", "Real prep work", "Independent local electricians"].map((t) => (
+              {["Written quotes first", "Real prep work", "Independent local electricians"].map((t) => (
                 <li key={t} className="flex items-center gap-2">
                   <IconCheck className="h-4 w-4 text-amber" /> {t}
                 </li>
@@ -134,7 +134,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
               </div>
               <div>
                 <dt className="text-sm font-semibold uppercase tracking-wide text-ink/50">Quote</dt>
-                <dd className="mt-1 text-ink/85">Free, written, no obligation</dd>
+                <dd className="mt-1 text-ink/85">Written, before work starts</dd>
               </div>
             </dl>
           </section>
@@ -179,7 +179,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
               ))}
             </ul>
             <p className="mt-4 text-sm text-ink/60">
-              The only way to know your price is a written quote — they&apos;re free.
+              The only way to know your price is a written quote from the electrician who inspected the job.
             </p>
           </section>
 
@@ -231,7 +231,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
         {/* Sidebar */}
         <aside className="space-y-8">
           <div className="card p-6">
-            <h2 className="font-serif text-xl font-semibold text-ink">Get a free quote</h2>
+            <h2 className="font-serif text-xl font-semibold text-ink">Get a written quote</h2>
             <p className="mt-2 text-[15px] text-ink/70">
               Two minutes. An independent local electrician follows up with a written quote.
             </p>

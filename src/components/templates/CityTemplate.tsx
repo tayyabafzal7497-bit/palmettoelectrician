@@ -43,7 +43,7 @@ export function CityTemplate({ city }: { city: City }) {
           path: routes.city("fl", city.slug),
           type: "ItemPage",
           name: `Electricians in ${label}`,
-          description: `House electricians in ${label}: local notes on housing, HOAs and what electricians see most, plus free written quotes from independent local electricians.`,
+          description: `House electricians in ${label}: local notes on housing, HOAs and what electricians see most, plus written quotes from independent local electricians.`,
           breadcrumbs: [
             { name: "Home", path: routes.home() },
             { name: "Service areas", path: routes.locations() },
@@ -80,7 +80,7 @@ export function CityTemplate({ city }: { city: City }) {
                 Call {site.phoneDisplay}
               </a>
               <Link href={routes.requestService({ zip: city.zips[0] })} className="btn-outline-light">
-                Get a free quote
+                Get a written quote
               </Link>
             </div>
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-white/15 pt-6 text-white">
@@ -94,7 +94,7 @@ export function CityTemplate({ city }: { city: City }) {
               </div>
               <div>
                 <dt className="text-xs font-semibold uppercase tracking-wider text-white/60">Quote</dt>
-                <dd className="mt-1 font-serif text-lg font-semibold">Free &amp; written</dd>
+                <dd className="mt-1 font-serif text-lg font-semibold">Written first</dd>
               </div>
             </dl>
           </div>
@@ -242,10 +242,10 @@ export function CityTemplate({ city }: { city: City }) {
           <div className="card p-6">
             <h2 className="font-serif text-xl font-semibold text-ink">Electricians in {shortName}</h2>
             <p className="mt-2 text-[15px] text-ink/70">
-              Get matched with an independent local electrician and a free written quote.
+              Get matched with an independent local electrician and a written quote.
             </p>
             <Link href={routes.requestService({ zip: city.zips[0] })} className="btn-primary mt-4 w-full">
-              Get a free quote
+              Get a written quote
             </Link>
           </div>
           {guides.length > 0 && (

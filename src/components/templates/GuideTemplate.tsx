@@ -34,6 +34,7 @@ export function GuideTemplate({ article }: { article: Article }) {
             { name: article.title, path: routes.guide(article.slug) },
           ],
           article,
+          faqs: article.faqs,
         })}
       />
 
@@ -90,9 +91,42 @@ export function GuideTemplate({ article }: { article: Article }) {
                     ))}
                   </ul>
                 )}
+                {sec.table && (
+                  <div className="overflow-x-auto">
+                    <table>
+                      <thead>
+                        <tr>
+                          {sec.table.headers.map((h) => (
+                            <th key={h}>{h}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {sec.table.rows.map((row) => (
+                          <tr key={row.join("|")}>
+                            {row.map((cell, ci) => (
+                              <td key={ci}>{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </section>
             ))}
           </div>
+
+          {article.faqs && article.faqs.length > 0 && (
+            <section aria-label="Frequently asked questions" className="mt-12">
+              <h2 className="font-serif text-2xl font-semibold text-ink">
+                Frequently asked questions
+              </h2>
+              <div className="mt-6">
+                <FaqList faqs={article.faqs} idPrefix={`guide-${article.slug}`} />
+              </div>
+            </section>
+          )}
 
           {article.editorialNote && (
             <p className="mt-8 border-l-4 border-line pl-4 text-sm italic text-ink/60">
@@ -104,7 +138,7 @@ export function GuideTemplate({ article }: { article: Article }) {
         <aside className="space-y-8">
           <div className="card p-6 lg:sticky lg:top-28">
             <h2 className="font-serif text-xl font-semibold text-ink">
-              {primaryService ? `Get ${primaryService.name.toLowerCase()} quoted` : "Get a free quote"}
+              {primaryService ? `Get ${primaryService.name.toLowerCase()} quoted` : "Get a written quote"}
             </h2>
             <p className="mt-2 text-[15px] text-ink/70">
               An independent local electrician follows up with a clear written quote.
