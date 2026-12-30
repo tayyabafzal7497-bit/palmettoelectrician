@@ -50,8 +50,8 @@ export const problems: Problem[] = [
     slug: "burning-smell-panel",
     symptom: "Burning smell or buzzing at the breaker panel",
     cause: "A loose or overheating connection inside the panel — stop and call promptly.",
-    serviceSlug: "electrical-panel-upgrades",
-    guideSlug: "panel-upgrade-signs",
+    serviceSlug: "emergency-electrician",
+    guideSlug: "burning-smell-from-breaker-panel",
     urgency: "high",
   },
   {

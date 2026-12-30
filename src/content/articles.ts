@@ -150,7 +150,7 @@ export const articles: Article[] = [
       },
     ],
     services: ["electrical-panel-upgrades", "circuit-breaker-repair"],
-    relatedArticles: ["breaker-keeps-tripping", "ev-charger-home-guide"],
+    relatedArticles: ["panel-upgrade-cost-factors", "breaker-keeps-tripping"],
     photo: "/photos/panel-upgrade.webp",
     published: "2026-10-31",
     updated: "2026-10-31",

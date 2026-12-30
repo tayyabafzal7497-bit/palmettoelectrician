@@ -24,7 +24,7 @@ export const site = {
 };
 
 export const BRAND_PROMISE =
-  "A clear written quote, a licensed electrician who explains the problem before starting work, and no surprise scope changes.";
+  "A clear written quote, an independent local electrician who explains the problem before starting work, and no surprise scope changes.";
 
 export const DISCLOSURE =
   "Palmetto Electrician connects homeowners with independent local electricians. " +

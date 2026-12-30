@@ -37,7 +37,7 @@ export const generalFaqs: Faq[] = [
   },
   {
     q: "Is electrical work dangerous to do myself?",
-    a: "Work inside a panel, on live circuits, or on new circuits should not be done by a homeowner — it can injure you and can create a fire risk if done wrong. Safe homeowner steps are limited to resetting a tripped breaker or GFCI once, testing detectors, and noting symptoms for the electrician. Anything beyond that belongs to a licensed electrician.",
+    a: "Work inside a panel, on live circuits, or on new circuits should not be done by a homeowner — it can injure you and can create a fire risk if done wrong. Safe homeowner steps are limited to resetting a tripped breaker or GFCI once, testing detectors, and noting symptoms for the electrician. Anything beyond that belongs to an independent local electrician — ask for their license and insurance details and verify them before work begins.",
   },
   {
     q: "What if my problem is an emergency, like a burning smell at the panel?",

@@ -479,8 +479,8 @@ export const moreServices: Service[] = [
       },
     ],
     related: [
+      "whole-house-generator-installation",
       "electrical-panel-upgrades",
-      "outdoor-lighting",
       "whole-home-surge-protection",
     ],
   },
@@ -565,6 +565,389 @@ export const moreServices: Service[] = [
       "outdoor-lighting",
       "outlet-switch-repair",
       "lighting-installation",
+    ],
+  },
+  {
+    slug: "emergency-electrician",
+    name: "Emergency Electrician",
+    category: "safety-repair",
+    status: "PUBLISHED",
+    updated: "2026-12-30",
+    timelineOptions: TIMELINE,
+    photo: "/photos/troubleshooting.webp",
+    seoTitle: "Emergency Electrician in Palmetto, FL",
+    metaDescription:
+      "Emergency electrician help in Palmetto, FL for burning smells, sparking outlets, buzzing panels, and sudden power loss. Call (833) 588-3875 to be connected with an independent local electrician.",
+    h1: "Emergency Electrician in Palmetto, FL",
+    answer:
+      "An electrical emergency is any sign that wiring or equipment is overheating, arcing, or failing in a way that could start a fire or shock someone: a burning smell, sparking, buzzing or heat at the panel, scorch marks, or a sudden loss of power to part of the house. If you see fire or smoke, leave and call 911 first. Otherwise, stop using the affected circuits if you can do so safely and call (833) 588-3875 — Palmetto Electrician connects you with an independent local electrician, and availability depends on the electricians serving your area at that moment.",
+    intro: [
+      "Most electrical problems can wait for a scheduled visit. A short list cannot. Heat, smell, sound, and visible damage are the warning signs that a connection or device is failing under load, and those faults tend to get worse, not better, the longer current flows through them. In Manatee County homes — older wiring near the river, salt-air corrosion on outdoor equipment, and panels working hard through long air-conditioning seasons — those signs deserve a prompt call rather than a wait-and-see weekend.",
+      "Palmetto Electrician is a referral service, not an electrical contractor: the call connects you with an independent local electrician who sets their own schedule and prices. That means no honest page can promise a specific arrival time. What you can control is the first few minutes: get people away from the fault, stop feeding it power where that is safe to do from a switch or a breaker handle, and describe the symptoms clearly when you call so the electrician knows what they are walking into.",
+    ],
+    signs: [
+      {
+        title: "Burning smell, buzzing, or heat at the panel",
+        body: "A hot, fishy, or burning-plastic smell near the breaker panel, a buzzing or sizzling sound, or a panel cover that feels warm points to an overheating connection inside. Do not open the panel. If a specific circuit is involved and you can switch its breaker off from the front without touching anything hot or damaged, do that, then call.",
+      },
+      {
+        title: "Sparking or scorching at an outlet or switch",
+        body: "Sparks when plugging something in, blackened outlet faces, or a switch that crackles means arcing at a loose or damaged connection. Stop using that outlet or switch, unplug anything connected to it if that is safe, and have it checked before it is used again.",
+      },
+      {
+        title: "Half the house loses power, or lights surge and dim",
+        body: "Losing one side of the house, or lights that brighten and dim as appliances run, can mean a failing service connection or a loose neutral — a fault that can damage appliances and overheat wiring. This is urgent even without a smell, and it is not fixed by resetting breakers repeatedly.",
+      },
+      {
+        title: "A breaker that trips instantly, every time",
+        body: "A breaker that will not stay on is usually seeing a short or ground fault. Resetting it again and again stresses the wiring. Leave it off, unplug what is on the circuit, and let an electrician find the fault with test equipment.",
+      },
+      {
+        title: "Water where electricity lives",
+        body: "A flooded garage, a leak dripping into a light fixture or panel, or storm damage that exposes wiring is an emergency. Keep clear of wet electrical equipment, do not touch switches with wet hands, and call the utility as well if the damage is at the meter or service drop.",
+      },
+    ],
+    process: [
+      {
+        title: "Make it safe, then call",
+        body: "Fire or smoke: leave and call 911. Otherwise stop using the affected outlet, switch, or circuit, switch the breaker off from the front only if that is clearly safe, and call (833) 588-3875 with the symptoms: what you smell, hear, or see, and when it started.",
+      },
+      {
+        title: "The electrician finds the fault first",
+        body: "An independent local electrician tests the circuit, the device, and the connections rather than guessing. The goal of the first visit is to make the home safe and identify the actual cause — a failed device, a loose connection, a damaged breaker, or a deeper wiring problem.",
+      },
+      {
+        title: "Written scope before repair work",
+        body: "Once the fault is found, the electrician explains the repair and quotes it in writing before starting, including whether a permit or inspection applies. Emergency make-safe work and the permanent repair are sometimes two steps; the quote should say which is which.",
+      },
+      {
+        title: "Test under load before sign-off",
+        body: "The repaired circuit is tested with its normal loads running, the panel is checked for heat or noise, and you are shown what was replaced and what to watch for over the next few days.",
+      },
+    ],
+    costFactors: [
+      "Whether the fault is a single device or connection, or runs deeper into the wiring or panel",
+      "Time of day and how urgently an electrician must attend — after-hours work is priced by the electrician, so ask before they start",
+      "Parts needed: breaker type, outlet or switch type, or panel components",
+      "Whether the permanent repair needs a permit and inspection in Manatee County",
+      "Access: attic, crawl space, or finished-wall work takes longer than an exposed panel or outlet",
+    ],
+    diy: {
+      safe: [
+        "Leaving the house and calling 911 if you see fire or smoke",
+        "Stopping use of the affected outlet, switch, or circuit and unplugging devices if safe",
+        "Switching a breaker off from the front of the panel when nothing is hot, wet, or damaged",
+        "Noting the symptoms and timing to tell the electrician",
+      ],
+      stop: DIY_STOP,
+    },
+    faqs: [
+      {
+        q: "What counts as an electrical emergency?",
+        a: "Burning smells, sparking, buzzing or heat at the panel, scorch marks, water in electrical equipment, and sudden partial power loss with surging or dimming lights. A single dead outlet with no smell, heat, or noise is usually a scheduled repair, not an emergency — but when in doubt, describe the symptoms on the call and ask.",
+      },
+      {
+        q: "How fast will an electrician arrive?",
+        a: "Palmetto Electrician connects you with independent local electricians; each sets their own schedule, so arrival time depends on who is available in your part of Manatee County when you call. Anyone who guarantees a specific arrival window before knowing the job is guessing. If there is fire or smoke, call 911 first — that response does not wait on an electrician.",
+      },
+      {
+        q: "Should I turn off the main breaker?",
+        a: "If a fault is clearly getting worse — smell strengthening, visible sparking, heat spreading — and you can reach the main breaker safely with dry hands and a dry floor, switching it off stops current to the house circuits. Do not wade through water to reach a panel, do not open the panel cover, and do not touch anything that is hot or damaged. When unsure, leave and call for help from outside.",
+      },
+      {
+        q: "Will the emergency visit fix everything in one trip?",
+        a: "Often the fault is a device or connection that can be repaired on the spot. Sometimes the first visit makes the home safe and the permanent repair — a panel change, a rewired circuit, a service repair — is quoted and scheduled with permits. The electrician should tell you which situation you are in before work starts.",
+      },
+    ],
+    related: [
+      "troubleshooting-power-loss",
+      "circuit-breaker-repair",
+      "electrical-panel-upgrades",
+    ],
+  },
+  {
+    slug: "whole-house-generator-installation",
+    name: "Whole-House Generator Installation",
+    category: "installation",
+    status: "PUBLISHED",
+    updated: "2026-12-30",
+    timelineOptions: TIMELINE,
+    photo: "/photos/generator.webp",
+    seoTitle: "Whole-House Generator Installation in Palmetto, FL",
+    metaDescription:
+      "Whole-house standby generator installation in Palmetto, FL: sizing, automatic transfer switch, fuel, permits, and placement for Manatee County storm season. Get a written quote.",
+    h1: "Whole-House Generator Installation in Palmetto, FL",
+    answer:
+      "A whole-house generator is a permanently installed standby unit that starts automatically when utility power fails and powers the home through an automatic transfer switch. The installation is an electrical and siting project as much as a purchase: the generator must be sized to the loads you actually want to run, placed with code clearances from windows and doors, connected to a fuel supply, and permitted and inspected. An independent local electrician sizes, quotes, and installs the electrical side; the written quote should cover the unit, the switch, the pad or mounting, fuel work, and permits as one scope.",
+    intro: [
+      "In Palmetto and across Manatee County, the generator conversation usually starts after the first long outage of storm season — a fridge warming up, no air conditioning, and a portable unit that needs refueling in the rain. A standby whole-house generator answers that differently: it sits on a pad outside, watches the utility feed, and takes over on its own within seconds of an outage, then hands power back when the grid returns.",
+      "This page is about the permanent installation. If you already own a portable generator and need a safe way to connect it to selected circuits, that is a smaller job — see the generator transfer switch page. A whole-house system is the larger project: bigger unit, automatic switch, fuel line or tank, and a load calculation that decides what the house can honestly run at once.",
+    ],
+    signs: [
+      {
+        title: "Outages regularly cost you food, work, or sleep",
+        body: "If every storm season brings a multi-hour or multi-day outage — and with it a warm house and a spoiling fridge — a standby unit that starts itself removes the refueling and cord-running routine entirely.",
+      },
+      {
+        title: "You need air conditioning or medical equipment backed up",
+        body: "Central AC and powered medical equipment are the loads portable generators struggle with. A properly sized standby system with load management can carry them, which is a sizing conversation, not a guess.",
+      },
+      {
+        title: "You are tired of running a portable in the rain",
+        body: "Portables need a dry, ventilated spot, manual starting, and fuel every few hours. A standby generator on natural gas or propane removes most of that, and starts whether you are home or not.",
+      },
+      {
+        title: "Your panel or service is being upgraded anyway",
+        body: "Panel and service work is the natural moment to add the automatic transfer switch and any load-management equipment, since the electrician is already working at the service entrance.",
+      },
+    ],
+    process: [
+      {
+        title: "Load calculation and sizing",
+        body: "The electrician adds up the loads you want backed up — AC, refrigeration, water heating, well or pool pumps, lighting, and outlets — and sizes the generator and switch to that list. Sizing to the whole house on paper and sizing to what actually runs together are different numbers; the quote should show the load list it is based on.",
+      },
+      {
+        title: "Placement, fuel, and permits",
+        body: "The unit needs a level pad, code clearances from openings and property lines, and a fuel supply: natural gas where available, or a propane tank sized for the runtime you want. Manatee County permitting and inspection apply to the electrical and fuel work, and flood-zone placement rules can matter near the river and coast — the installer should address all of it in the quote.",
+      },
+      {
+        title: "Switch, wiring, and startup",
+        body: "The automatic transfer switch is installed at the service, the generator is wired and fueled, and the system is started and tested by simulating an outage: utility power is cut, the generator starts, the house transfers, and loads are checked under real conditions.",
+      },
+      {
+        title: "Walkthrough and maintenance plan",
+        body: "You are shown the controller, the exercise cycle that keeps the unit ready, what the fault indicators mean, and the maintenance the manufacturer requires — oil, filters, and battery checks on a schedule, whoever performs them.",
+      },
+    ],
+    costFactors: [
+      "Generator size, which follows the load list — backing up central AC is the biggest single driver",
+      "Fuel type: existing natural gas service versus a new propane tank and line",
+      "Distance from the gas meter or tank and from the electrical service to the pad",
+      "Whether the panel or service must be upgraded to accept the transfer switch",
+      "Pad, flood elevation, and clearance constraints on the lot",
+      "Permit and inspection fees in Manatee County",
+    ],
+    diy: {
+      safe: [
+        "Listing the loads you want backed up, in priority order",
+        "Checking whether your home has natural gas service and where the meter sits",
+        "Noting flood history and the highest water you have seen on the lot",
+      ],
+      stop: [
+        "Connecting any generator to house wiring without a transfer switch or interlock",
+        "Running a generator in a garage, carport, or anywhere exhaust can enter the house",
+        "Sizing or wiring a standby system, fuel line, or transfer switch yourself",
+        "Backfeeding through a dryer outlet or any double-ended cord",
+      ],
+    },
+    faqs: [
+      {
+        q: "Whole-house generator or portable with a transfer switch?",
+        a: "A portable with a transfer switch covers priority circuits — fridge, lights, communications — for far less equipment, but you start it, fuel it, and manage loads by hand. A standby whole-house system starts itself, can carry air conditioning if sized for it, and runs on piped fuel. The honest comparison is convenience and capacity against a much larger installation; an electrician can quote both scopes so you can decide with real numbers from your own house.",
+      },
+      {
+        q: "Will it run my whole house at once?",
+        a: "Only if it is sized and load-managed for that. Most homes back up everything that matters rather than literally every circuit at full load simultaneously. The load calculation in the quote should state plainly what runs together and what the load-management equipment sheds when demand peaks.",
+      },
+      {
+        q: "Where can the generator sit?",
+        a: "On a level pad with manufacturer and code clearances from windows, doors, and vents — exhaust contains carbon monoxide, so placement is a safety decision, not a landscaping one. Flood elevation and setback rules can also apply in parts of Manatee County. The installer confirms the spot before the quote is final.",
+      },
+      {
+        q: "What maintenance does a standby generator need?",
+        a: "A weekly or biweekly self-exercise, plus scheduled oil, filter, spark plug, and battery service per the manufacturer. A generator that is never maintained is a generator that fails during the storm it was bought for, so ask what service plans the installer offers and what they include.",
+      },
+    ],
+    related: [
+      "generator-transfer-switch",
+      "electrical-panel-upgrades",
+      "whole-home-surge-protection",
+    ],
+  },
+  {
+    slug: "electrical-repair",
+    name: "Electrical Repair",
+    category: "safety-repair",
+    status: "PUBLISHED",
+    updated: "2026-12-30",
+    timelineOptions: TIMELINE,
+    photo: "/photos/outlet-repair.webp",
+    seoTitle: "Electrical Repair in Palmetto, FL",
+    metaDescription:
+      "Electrical repair in Palmetto, FL: dead outlets, faulty switches, flickering lights, and wiring faults diagnosed and repaired by an independent local electrician. Get a written quote.",
+    h1: "Electrical Repair in Palmetto, FL",
+    answer:
+      "Electrical repair covers the faults that make a home's wiring misbehave without an obvious single cause: dead outlets, switches that buzz or fail, lights that flicker, circuits that lose power, and connections loosened by heat and time. The repair starts with diagnosis — testing the circuit to find where power stops or why it misbehaves — because replacing parts by guesswork leaves the real fault in the wall. An independent local electrician finds the cause, quotes the fix in writing, and tests the circuit under load before calling it done.",
+    intro: [
+      "Most repair calls in Palmetto homes start small: one outlet dead, one switch warm, one room's lights flickering when the AC starts. Small symptoms have a short list of usual causes — a tripped GFCI upstream, a failed device, a loose connection at a back-stabbed outlet, a breaker going bad — and a shorter list of causes that matter urgently, like a loose neutral or arcing connection. Telling those apart is the diagnostic work, and it is why repair pricing follows inspection rather than a phone guess.",
+      "Age and environment shape what an electrician finds here. Older homes near the Manatee River may have ungrounded circuits, aluminum branch wiring from a specific building era, or panels that have run out of room. Coastal humidity corrodes outdoor and garage connections. A good repair addresses the cause in that context — and says plainly when a string of small faults is really one bigger conversation about the panel or the wiring.",
+    ],
+    signs: [
+      {
+        title: "An outlet or switch is dead, warm, or buzzing",
+        body: "Warmth, buzzing, or a crackling switch means a connection is failing under load. Stop using it and have it replaced and the wiring checked — the device is often the symptom, not the whole problem.",
+      },
+      {
+        title: "Lights flicker or dim when appliances start",
+        body: "Occasional dimming when a large motor starts can be normal. Flickering across rooms, or lights that brighten as well as dim, points to a loose connection or neutral problem that needs prompt diagnosis.",
+      },
+      {
+        title: "Part of a circuit works and part does not",
+        body: "When half a room or one wall loses power while the breaker stays on, the break is usually at a device or junction along the run. An electrician traces the circuit device by device to find where power stops.",
+      },
+      {
+        title: "The same fault keeps coming back",
+        body: "A GFCI that trips weekly, a breaker that trips on the same load, or an outlet that fails again after replacement means the cause was never found. Repeated symptoms deserve testing, not another like-for-like swap.",
+      },
+    ],
+    process: [
+      {
+        title: "Describe the symptoms",
+        body: "When you call, say what stopped working, when it started, and whether there is smell, heat, or noise. That sorts urgent faults from scheduled repairs and helps the electrician arrive with the right devices and test gear.",
+      },
+      {
+        title: "Diagnose before replacing",
+        body: "The electrician tests voltage and continuity along the circuit, checks the panel and the devices on the run, and finds the actual break or fault. You get the cause in plain language before any repair is quoted.",
+      },
+      {
+        title: "Written quote, then repair",
+        body: "The fix — a device, a connection, a breaker, a section of wiring — is quoted in writing with parts and labor scope. If diagnosis uncovers a bigger issue, like a panel problem behind the small fault, that is quoted separately so you can decide.",
+      },
+      {
+        title: "Test under real load",
+        body: "The repaired circuit is run with its normal loads, GFCI and AFCI protection is tested where present, and the work area is left labeled and tidy.",
+      },
+    ],
+    costFactors: [
+      "Diagnosis time: a fault at the first device checked versus one buried mid-run in finished walls",
+      "Parts: standard devices versus GFCI, AFCI, smart, or weather-resistant types",
+      "Whether wiring must be repaired or replaced, not just the device on the wall",
+      "Access: attic, crawl space, or cutting and patching finished surfaces",
+      "Whether the fault traces back to the panel, which becomes panel work",
+    ],
+    diy: {
+      safe: [
+        "Checking whether a GFCI upstream has tripped and resetting it once",
+        "Resetting a tripped breaker once after unplugging the load",
+        "Noting which outlets, switches, and rooms are affected for the electrician",
+      ],
+      stop: DIY_STOP,
+    },
+    faqs: [
+      {
+        q: "Can you quote my repair over the phone?",
+        a: "Not honestly, beyond explaining what affects the price. A dead outlet can be a tripped GFCI, a failed device, or a broken connection three devices upstream, and those are different jobs. An electrician diagnoses first, then quotes the actual repair in writing before starting it.",
+      },
+      {
+        q: "Is a flickering light an emergency?",
+        a: "One lamp flickering is usually the bulb or the fixture. Flickering across several rooms, especially with dimming and brightening as appliances run, can mean a loose neutral or service connection and should be checked promptly. Add a burning smell, heat, or buzzing and it moves to emergency — stop using the affected circuits and call.",
+      },
+      {
+        q: "Why did the new outlet fail again?",
+        a: "Usually because the device was replaced without finding why it failed: a loose or overheated connection, an overloaded circuit, moisture in the box, or aluminum wiring landed on a device not rated for it. A repair that tests the circuit and checks the connections lasts; a swap alone often does not.",
+      },
+      {
+        q: "Do repairs need a permit?",
+        a: "Like-for-like device replacement generally does not. New circuits, panel work, and service changes generally do in Manatee County. The electrician quoting the job confirms which side of that line your repair falls on.",
+      },
+    ],
+    related: [
+      "outlet-switch-repair",
+      "troubleshooting-power-loss",
+      "circuit-breaker-repair",
+    ],
+  },
+  {
+    slug: "electrical-inspection",
+    name: "Electrical Inspection",
+    category: "safety-repair",
+    status: "PUBLISHED",
+    updated: "2026-12-30",
+    timelineOptions: TIMELINE,
+    photo: "/photos/panel-upgrade.webp",
+    seoTitle: "Electrical Inspection in Palmetto, FL",
+    metaDescription:
+      "Home electrical inspection in Palmetto, FL: panel, wiring, GFCI and AFCI protection, and safety issues checked and reported in writing by an independent local electrician.",
+    h1: "Electrical Inspection in Palmetto, FL",
+    answer:
+      "A home electrical inspection is a systematic check of the panel, circuits, devices, and protection in a house, reported in writing with issues ranked by urgency. Homeowners order one before buying or selling, after an insurance question about the panel, when a home is decades old and never checked, or before adding a large load like an EV charger. The electrician inspects and reports; any repairs are quoted separately, so the report is advice you can act on rather than a sales list.",
+    intro: [
+      "Electrical problems hide better than most: behind panel covers, inside junction boxes, and in attics nobody visits. An inspection brings the visible evidence together — panel brand and condition, breaker types, grounding and bonding, GFCI and AFCI protection where code expects it, signs of heat or corrosion, and the state of outdoor equipment that Gulf Coast weather works on year-round.",
+      "In Palmetto's housing mix that check matters in both directions. Older homes may still have fuse boxes, ungrounded outlets, or panels from brands electricians flag on sight. Newer subdivisions may have a full panel with no room for the EV charger or workshop circuit the owner is planning. Either way, a written report turns guesswork into a sequenced list: fix now for safety, plan soon, and leave alone.",
+    ],
+    signs: [
+      {
+        title: "You are buying or selling a home",
+        body: "A general home inspection flags electrical concerns but rarely opens the panel or tests circuits in depth. A dedicated electrical inspection tells a buyer what they are actually inheriting and gives a seller a repair list before it becomes a negotiation surprise.",
+      },
+      {
+        title: "Your insurer asked about the panel",
+        body: "Insurers increasingly ask about panel age and brand, fuse boxes, and aluminum wiring. An electrician's written report documents what is actually installed, and quotes any required change separately.",
+      },
+      {
+        title: "The home is decades old and never checked",
+        body: "Connections loosen with heat cycles, devices wear out, and previous owners' DIY work accumulates. A periodic inspection catches the warm outlet, the double-tapped breaker, and the missing GFCI before they announce themselves.",
+      },
+      {
+        title: "You are planning a large new load",
+        body: "An EV charger, hot tub, workshop, or addition starts with knowing the service size and panel capacity. Inspecting first prevents buying equipment the house cannot yet support.",
+      },
+    ],
+    process: [
+      {
+        title: "Panel and service check",
+        body: "The electrician examines the service entrance, meter, panel brand and condition, breaker types and sizing, grounding and bonding, and looks for heat damage, corrosion, double-tapped breakers, and unlabelled or overloaded circuits.",
+      },
+      {
+        title: "Circuits, devices, and protection",
+        body: "Outlets and switches are sampled and tested, GFCI protection is checked in kitchens, bathrooms, garages, and outdoors, AFCI protection is verified where required, and detectors, outdoor equipment, and visible attic or garage wiring are reviewed.",
+      },
+      {
+        title: "Written report, ranked by urgency",
+        body: "Findings come back in writing, sorted into safety issues to fix now, code and protection gaps to plan, and observations to monitor. Each item says what was found and where, in plain language.",
+      },
+      {
+        title: "Repairs quoted separately",
+        body: "Any work the report recommends is quoted as its own written scope. You can have the same electrician do it, get another quote, or phase it — the report is yours either way.",
+      },
+    ],
+    costFactors: [
+      "Home size and the number of panels, subpanels, and circuits to check",
+      "Age of the home and how much undocumented work must be traced",
+      "Whether testing beyond visual inspection is needed, such as load checks for a planned EV charger",
+      "Access to attics, crawl spaces, and outbuildings with their own wiring",
+      "Report detail required, for example for an insurer or a real-estate transaction",
+    ],
+    diy: {
+      safe: [
+        "Testing GFCI outlets with their test buttons and resetting them",
+        "Pressing detector test buttons and noting detector ages",
+        "Listing known issues — dead outlets, warm switches, past trips — for the electrician",
+      ],
+      stop: DIY_STOP,
+    },
+    faqs: [
+      {
+        q: "Is this the same as a county permit inspection?",
+        a: "No. A county inspection verifies permitted work against code at specific stages of a project. A home electrical inspection is a private, whole-system check you order for your own information — buying, selling, insurance, or peace of mind — and it produces a written report rather than a pass-or-fail permit sign-off.",
+      },
+      {
+        q: "What does the report include?",
+        a: "The panel and service condition, breaker and wiring issues found, GFCI and AFCI protection status, detector and outdoor-equipment observations, and each finding ranked by urgency with a plain-language explanation. Repairs are quoted separately so the report stands on its own.",
+      },
+      {
+        q: "How often should a home be inspected?",
+        a: "There is no single rule. Sensible triggers are buying or selling, an insurer's question, a home passing a few decades without a check, adding a large load, or noticing recurring symptoms like trips and flicker. Older wiring and coastal corrosion argue for not letting it go indefinitely.",
+      },
+      {
+        q: "Will the inspection find everything?",
+        a: "It finds what is visible and testable without opening walls: panel condition, device and protection status, signs of heat, corrosion, and improper work. Wiring fully concealed in finished walls cannot be certified from an inspection, and an honest report says so rather than promising certainty it cannot deliver.",
+      },
+    ],
+    related: [
+      "electrical-panel-upgrades",
+      "circuit-breaker-repair",
+      "smoke-carbon-monoxide-detectors",
     ],
   },
 ];

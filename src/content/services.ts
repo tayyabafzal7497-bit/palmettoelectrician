@@ -136,7 +136,7 @@ export const services: Service[] = [
     ],
     related: [
       "circuit-breaker-repair",
-      "troubleshooting-power-loss",
+      "electrical-inspection",
       "whole-home-surge-protection",
     ],
   },

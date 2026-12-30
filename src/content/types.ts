@@ -35,7 +35,7 @@ export interface Service {
   diy?: { safe: string[]; stop: string[] };
   faqs: Faq[];
   related: string[]; // service slugs
-  /** Painting rarely has emergencies; timeline routing instead. */
+  /** Timeline routing options shown on the lead form. */
   timelineOptions: string[];
   photo?: string;
   updated: string; // ISO date
@@ -83,6 +83,7 @@ export interface ArticleSection {
   heading: string;
   body: string[];
   list?: string[];
+  table?: { headers: string[]; rows: string[][] };
 }
 
 export interface Article {
@@ -95,6 +96,7 @@ export interface Article {
   /** Short direct answer box. */
   answer: string;
   sections: ArticleSection[];
+  faqs?: Faq[];
   services: string[]; // related service slugs
   relatedArticles: string[];
   editorialNote?: string;
